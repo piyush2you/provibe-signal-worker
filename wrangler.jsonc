@@ -1,0 +1,13 @@
+{
+  "name": "provibe-signal",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-01",
+  "workers_dev": false,
+  // Add your route in the Cloudflare dashboard, e.g. example.com/*
+  "keep_vars": true,
+  "vars": {
+    "SITE_KEY": "",
+    "INGEST_URL": "",
+    "INJECT_SCRIPT": "false"
+  }
+}

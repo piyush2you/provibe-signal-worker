@@ -1,0 +1,31 @@
+{
+  "name": "provibe-signal-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "cloudflare": {
+    "bindings": {
+      "SITE_KEY": {
+        "description": "Your Provibe Signal site key (starts with `sk_`)."
+      },
+      "SITE_SECRET": {
+        "description": "Your Provibe Signal site secret (starts with `ss_`). Keep it private."
+      },
+      "INGEST_URL": {
+        "description": "The ingest URL shown in Provibe Signal."
+      },
+      "INJECT_SCRIPT": {
+        "description": "`true` also adds the visit tracking script to your pages."
+      }
+    }
+  },
+  "devDependencies": {
+    "wrangler": "4.169.1",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.9.3"
+  }
+}
